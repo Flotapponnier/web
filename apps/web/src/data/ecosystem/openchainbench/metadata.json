@@ -1,0 +1,8 @@
+{
+  "name": "OpenChainBench",
+  "url": "https://openchainbench.com/benchmarks/rpc-capabilities/base",
+  "description": "Open, reproducible live benchmarks for crypto infrastructure. Continuously measures free public RPC latency, block time and transaction fees on Base, with open methodology and a free JSON API.",
+  "imageUrl": "/images/partners/openchainbench.webp",
+  "category": "infra",
+  "subcategory": "data"
+}
