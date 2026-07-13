@@ -2936,6 +2936,14 @@
     "imageUrl": "/images/partners/openblock.png"
   },
   {
+    "name": "OpenChainBench",
+    "category": "infra",
+    "subcategory": "data",
+    "description": "Live, neutral benchmark of Base public RPC latency and other crypto infrastructure metrics, probed from three regions every minute with open methodology and CC BY 4.0 data.",
+    "url": "https://openchainbench.com/benchmarks/base-rpc",
+    "imageUrl": "/images/partners/openchainbench.png"
+  },
+  {
     "name": "OpenCoin AI",
     "description": "OpenCoin AI is a series of AI-powered applications fueled by real-time cross-chain data.",
     "url": "https://opencoin.ai",
